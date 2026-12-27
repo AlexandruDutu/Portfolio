@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #ececee;
+  background: linear-gradient(rgba(34, 35, 39, 0.88), rgba(12, 12, 14, 0.96)), url("images/pop.jpg") center / cover fixed #17181b;
+}
+body.profil {
+  background: linear-gradient(rgba(18, 19, 22, 0.9), rgba(18, 19, 22, 0.95)), url("images/pep.jpeg") center / cover fixed #17181b;
+}
+body.clair {
+  color: #191a1d;
+  background: linear-gradient(rgba(248, 248, 250, 0.9), rgba(248, 248, 250, 0.9)), url("images/lal.jpeg") center / cover fixed #f8f8fa;
+}
+body.cafe {
+  background: #2b211c;
+}
+body.foret {
+  background: #15261f;
+}
+body.nuit {
+  background: #141d33;
+}
+a, button {
+  font: inherit;
+  color: inherit;
+  transition: opacity 0.2s, background-color 0.2s;
+}
+a:hover, button:hover {
+  opacity: 0.7;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+}
+.menu a {
+  text-decoration: none;
+}
+.menu button {
+  background: none;
+  border: 1px solid rgba(128, 128, 128, 0.6);
+  border-radius: 2rem;
+  padding: 0.25rem 0.75rem;
+  cursor: pointer;
+}
+.grise, .menu .verrouille {
+  opacity: 0.45;
+}
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2rem;
+}
+.centre {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin: 1rem 0;
+}
+h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin: 6rem 0 0;
+}
+h3 {
+  font-size: 1.125rem;
+}
+.haut {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+.haut div {
+  flex: 1;
+}
+.haut .rectangle {
+  height: 18rem;
+  background: url("images/photo.jpg") center / contain no-repeat #55565a;
+}
+.bouton {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  background: #5580e6;
+  color: #101114;
+  font-weight: 700;
+  text-decoration: none;
+}
+.recherche, .documents, footer {
+  text-align: center;
+}
+.colonnes {
+  display: flex;
+  gap: 2rem;
+  margin: 3rem 0 6rem;
+}
+.colonne {
+  flex: 1;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.75rem;
+  background: rgba(128, 128, 128, 0.16);
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 4rem;
+}
+.details div {
+  flex: 1 1 16rem;
+}
+.documents {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 4rem;
+}
+footer {
+  padding: 2rem;
+  font-style: italic;
+}
+#message {
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90%;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  background: #5580e6;
+  color: #101114;
+}
+#message:empty {
+  display: none;
+}
+@media (max-width: 700px) {
+  .menu {
+    gap: 1rem;
+    padding: 1rem;
+  }
+  .haut, .colonnes {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  h1 {
+    font-size: 2.25rem;
+  }
+}

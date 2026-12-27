@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil - Alexandru DUTU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="accueil">
+  <nav class="menu">
+    <a href="index.html">Accueil</a>
+    <a href="profil.html">Profil</a>
+    <span class="grise">Projets (bientôt)</span>
+    <span class="grise">Mini jeu (bientôt)</span>
+    <button id="boutonTheme" onclick="changerTheme()">Mode clair</button>
+    <button class="couleur verrouille" onclick="choisirCouleur('cafe')">Café</button>
+    <button class="couleur verrouille" onclick="choisirCouleur('foret')">Forêt</button>
+    <button class="couleur verrouille" onclick="choisirCouleur('nuit')">Nuit</button>
+  </nav>
+  <main class="centre">
+    <p id="salutation"></p>
+    <h1 onclick="compterClics()">Alexandru DUTU</h1>
+    <p>IT student and coffee lover</p>
+    <p id="secret"></p>
+  </main>
+  <footer>
+    <p id="pied"></p>
+    <a href="https://www.linkedin.com/in/catalin-dutu" target="_blank">LinkedIn</a>
+  </footer>
+  <p id="message" role="status"></p>
+  <script src="script.js"></script>
+</body>
+</html>

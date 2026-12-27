@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil - Alexandru DUTU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="profil">
+  <nav class="menu">
+    <a href="index.html">Accueil</a>
+    <a href="profil.html">Profil</a>
+    <span class="grise">Projets (bientôt)</span>
+    <span class="grise">Mini jeu (bientôt)</span>
+    <button id="boutonTheme" onclick="changerTheme()">Mode clair</button>
+    <button class="couleur verrouille" onclick="choisirCouleur('cafe')">Café</button>
+    <button class="couleur verrouille" onclick="choisirCouleur('foret')">Forêt</button>
+    <button class="couleur verrouille" onclick="choisirCouleur('nuit')">Nuit</button>
+  </nav>
+  <main>
+    <section class="haut">
+      <div>
+        <h1>Alexandru DUTU</h1>
+        <p>Qui je suis : un étudiant en informatique qui n’aime pas s’enfermer dans une case, touche-à-tout et d’une curiosité sans limite (je vous bats très probablement aux échecs aussi)</p>
+        <a class="bouton" href="fichiers/CV_Alexandru_DUTU.pdf" download onclick="debloquerCouleurs()">Télécharger mon CV</a>
+      </div>
+      <div class="rectangle"></div>
+    </section>
+    <h2>Compétences</h2>
+    <p class="recherche">Je recherche un stage dès fin mai 2027 et une alternance dès septembre 2027.</p>
+    <section class="colonnes">
+      <div class="colonne">
+        <h3>Développement</h3>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>PHP</li>
+          <li>JS</li>
+          <li>Fetch</li>
+          <li>API avec Go</li>
+          <li>Laravel</li>
+          <li>Python</li>
+          <li>C</li>
+          <li>Assembleur NASM</li>
+        </ul>
+      </div>
+      <div class="colonne">
+        <h3>Données et outils</h3>
+        <ul>
+          <li>phpMyAdmin</li>
+          <li>SQL</li>
+          <li>MCD/MLD</li>
+          <li>NoSQL</li>
+          <li>MongoDB</li>
+          <li>Excel/VBA</li>
+          <li>Lucidchart</li>
+          <li>Enterprise Architect</li>
+        </ul>
+      </div>
+      <div class="colonne">
+        <h3>Système, réseau, sécurité</h3>
+        <ul>
+          <li>Linux</li>
+          <li>Cisco Packet Tracer</li>
+          <li>GLPI</li>
+          <li>EVE-NG</li>
+          <li>TryHackMe</li>
+          <li>Root-Me</li>
+        </ul>
+      </div>
+    </section>
+    <section class="details">
+      <div>
+        <h3>Formation</h3>
+        <ul>
+          <li>2025 à aujourd’hui : Bachelor Informatique, ESGI Paris</li>
+          <li>2022 à 2025 : Bac général (maths, SES, NSI), lycée Joliot-Curie, Nanterre</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Expériences</h3>
+        <ul>
+          <li>Août 2026 : stage chez Mosalys (Paris). Développement d’une application web : comptes, QCM, certificats, e-mails et back-office</li>
+          <li>Depuis 2022 : technicien audiovisuel bénévole à Vincennes (câblage, son, vidéo)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Langues</h3>
+        <ul>
+          <li>Roumain C2</li>
+          <li>Anglais C1</li>
+          <li>Italien B2</li>
+          <li>Espagnol A2</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Qualités</h3>
+        <ul>
+          <li>Ponctualité</li>
+          <li>Autonomie</li>
+          <li>Capacité d’adaptation</li>
+          <li>Esprit collectif</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Intérêts</h3>
+        <ul>
+          <li>Informatique</li>
+          <li>Audiovisuel</li>
+          <li>Art</li>
+        </ul>
+      </div>
+    </section>
+    <p class="documents">
+      <a href="fichiers/CV_Alexandru_DUTU.pdf" download onclick="debloquerCouleurs()">Mon CV (PDF)</a>
+      <a href="fichiers/Lettre_Alexandru_DUTU.docx" download>Ma lettre de motivation (Word)</a>
+    </p>
+  </main>
+  <footer>
+    <p id="pied"></p>
+    <a href="https://www.linkedin.com/in/catalin-dutu" target="_blank">LinkedIn</a>
+  </footer>
+  <p id="message" role="status"></p>
+  <script src="script.js"></script>
+</body>
+</html>
